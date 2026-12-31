@@ -1,6 +1,6 @@
-from taichi_sweep.turing_pattern import SweepTuring
 import bencher as bch
 
+from taichi_sweep.turing_pattern import SweepTuring
 
 if __name__ == "__main__":
     run_cfg = bch.BenchRunCfg()
@@ -22,7 +22,7 @@ if __name__ == "__main__":
 
     const_vars = [["duration", 40], ["resolution", 200], ["feed", 0.3], ["record_volume_vid", True]]
 
-    kwargs = dict(result_vars=result_vars, const_vars=const_vars)
+    kwargs = {"result_vars": result_vars, "const_vars": const_vars}
 
     def publish_args(branch_name):
         return (

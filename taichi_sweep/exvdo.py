@@ -1,5 +1,5 @@
-from vedo import Volume, show
 import numpy as np
+from vedo import Volume, show
 
 # Create the isosurface browser
 vol = np.random.rand(30, 30, 30)

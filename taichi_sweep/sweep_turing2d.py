@@ -1,6 +1,6 @@
-from taichi_sweep.turing_pattern import SweepTuring
 import bencher as bch
 
+from taichi_sweep.turing_pattern import SweepTuring
 
 if __name__ == "__main__":
     run_cfg = bch.BenchRunCfg()
@@ -13,7 +13,10 @@ if __name__ == "__main__":
     turing.headless = True
     bench = turing.to_bench(run_cfg)
 
-    kwargs = dict(result_vars=["vid", "voxel"], const_vars=[["duration", 40], ["resolution", 200]])
+    kwargs = {
+        "result_vars": ["vid", "voxel"],
+        "const_vars": [["duration", 40], ["resolution", 200]],
+    }
 
     # bench.plot_sweep("turing",input_vars=[SweepTuring.param.feed,SweepTuring.param.Dv],result_vars=result_vars,const_vars=const_vars)
     # SweepTuring.param.Dv.default = 0.0825

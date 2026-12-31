@@ -1,4 +1,5 @@
 import bencher as bch
+
 from taichi_sweep.turing_pattern import SweepTuring
 
 if __name__ == "__main__":
@@ -10,7 +11,7 @@ if __name__ == "__main__":
     bench.plot_sweep(
         "turing",
         input_vars=["feed", bch.p("Du", [0.13, 0.19])],
-        const_vars=dict(record_volume_vid=True),
+        const_vars={"record_volume_vid": True},
     )
 
     # bench.report.publish(publish_args, "docs")

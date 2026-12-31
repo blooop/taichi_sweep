@@ -1,7 +1,7 @@
 """Use sliders to slice a Volume
 (click button to change colormap)"""
 
-from vedo import dataurl, Volume, Text2D
+from vedo import Text2D, Volume, dataurl
 from vedo.applications import Slicer3DPlotter
 
 vol = Volume(dataurl + "embryo.slc")

@@ -1,6 +1,6 @@
 """Use slab() to extract a "thick" 2D slice from a 3D volume"""
 
-from vedo import Axes, Volume, Box, dataurl, settings, show
+from vedo import Axes, Box, Volume, dataurl, settings, show
 
 settings.default_font = "Calco"
 

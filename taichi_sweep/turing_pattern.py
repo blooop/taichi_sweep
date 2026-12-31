@@ -1,14 +1,15 @@
-import sys
-import numpy as np
 import math
-from vedo import Volume, Plotter
+import sys
+
 import bencher as bch
+import numpy as np
 import panel as pn
 import pyvista as pv
 import taichi as ti
 import taichi.math as tm
-from taichi_sweep.video_writer import VideoWriter
+from vedo import Plotter, Volume
 
+from taichi_sweep.video_writer import VideoWriter
 
 # https://www.degeneratestate.org/posts/2017/May/05/turing-patterns/
 
@@ -178,7 +179,7 @@ if __name__ == "__main__":
 
     SweepTuring.param.Du.bounds = [0.13, 0.19]
 
-    plot_kwargs = dict(width=600, height=600)
+    plot_kwargs = {"width": 600, "height": 600}
     # SweepTuring.param.Dv.bounds = [0.08, 0.09]
 
     bench.plot_callbacks = []
